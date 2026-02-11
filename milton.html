@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Milton Info</title>
+
+	<style>
+		/* Reset and base styles */
+		* {
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body {
+			font-family: 'Inter', sans-serif;
+			line-height: 1.6;
+			color: #333;
+			background-color: #f4f4f4;
+			padding: 20px;
+		}
+
+		.container {
+			max-width: 800px;
+			margin: 0 auto;
+			background-color: #fff;
+			padding: 40px;
+			border-radius: 8px;
+			box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+		}
+
+		.profile h1 {
+			font-size: 2.5rem;
+			font-weight: 800;
+			text-align: center;
+			margin-bottom: 40px;
+			color: #2c3e50;
+		}
+
+		section {
+			margin-bottom: 30px;
+		}
+
+		section h2 {
+			font-size: 1.5rem;
+			font-weight: 700;
+			margin-bottom: 15px;
+			color: #34495e;
+			border-bottom: 2px solid #3498db;
+			padding-bottom: 5px;
+		}
+
+		section p {
+			margin-bottom: 10px;
+			font-weight: 400;
+		}
+
+		section p strong {
+			font-weight: 600;
+			color: #2c3e50;
+		}
+
+		ul {
+			list-style-type: none;
+			padding-left: 0;
+		}
+
+		ul li {
+			background-color: #ecf0f1;
+			margin-bottom: 5px;
+			padding: 8px 12px;
+			border-radius: 4px;
+			font-weight: 500;
+		}
+
+		footer {
+			text-align: center;
+			margin-top: 40px;
+			font-size: 0.9rem;
+			color: #7f8c8d;
+		}
+
+		/* Responsive design */
+		@media (max-width: 600px) {
+			.container {
+				padding: 20px;
+			}
+
+			.profile h1 {
+				font-size: 2rem;
+			}
+
+			section h2 {
+				font-size: 1.3rem;
+			}
+		}
+	</style>
+</head>
+
+<body>
+
+<main class="container">
+
+	<section class="profile">
+		<h1>Milton R. Censon</h1>
+	</section>
+
+	<section>
+		<h2>Home / About me</h2>
+		<p><strong>Name:</strong> Milton R. Censon</p>
+		<p><strong>Short Self - Introduction:</strong> Hi, I’m Milton Censon, an aspiring IT professional with skills in C#, JavaScript, C++, and web development. I’m passionate about programming and creating efficient, user-friendly applications while continuously improving my technical skills.</p>
+		<p> <strong>Objectives:</strong> To obtain a challenging position in the IT field where I can apply my programming skills, continue learning, and contribute to the success of the company.</p>
+	</section>
+    
+    <section>
+		<h2>Work Experience</h2>
+		<p><strong>Position:</strong> Panel Beater</p>
+		<p><strong>Type of Employment:</strong> Part- Time Job</p>
+		<p><strong>Company Name:</strong> Elmers Auto repair and parts shop</p>
+        <p><strong>Company Address:</strong> Frances Calumpit, Bulacan</p>
+	</section>
+
+	<section>
+		<h2>Educational Background</h2>
+
+		<p>Associate in Computer Technology</p>
+		<p>Bulacan Polytechnic College</p>
+		<p>2025-2026 – Present</p>
+	</section>
+
+	<section>
+		<h2>Skills</h2>
+		<ul>
+			<li>JavaScript</li>
+			<li>HTML & CSS</li>
+			<li>C# </li>
+		</ul>
+	</section>
+
+	<section>
+		<h2>Contact Details</h2>
+		<p>Phone: 0981-0331-130</p>
+        <p>Email: censonmilton@gmail.com</p>
+		<p>Facebook:Milton Retreta Censon</p>
+	</section>
+
+</main>
+
+<footer>
+	<p>© <span id="year"></span> Milton R. Censon</p>
+</footer>
+
+<script>
+	document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
